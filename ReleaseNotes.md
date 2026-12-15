@@ -1,6 +1,6 @@
 # Target Lock 1.1
 
-Release candidate documentation. The published Fab version remains the authoritative compatibility record until this update is approved.
+Check the [Fab listing](https://www.fab.com/listings/0bc4b733-f81e-44ba-9882-0189410586f9) for supported Unreal Engine versions before installing an update.
 
 ## Changes
 
